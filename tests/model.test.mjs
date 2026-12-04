@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {seed,register,checkin} from '../src/model.mjs';
+test('inscrição e duplicidade',()=>{let d=structuredClone(seed);let t=register(d,'Ana Teste','ana@exemplo.test','Inteira');assert.equal(d.tickets[0],t);assert.throws(()=>register(d,'Ana Teste','ana@exemplo.test','Inteira'),/já consta/)});
+test('capacidade e check-in único',()=>{let d=structuredClone(seed);d.event.capacity=2;assert.throws(()=>register(d,'Ana','ana@exemplo.test','Inteira'),/esgotada/);checkin(d.tickets[0]);assert.throws(()=>checkin(d.tickets[0]),/já foi/)});

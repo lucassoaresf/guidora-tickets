@@ -1,0 +1,3 @@
+# Estado
+
+Nível 1 — protótipo interativo. Página editorial de evento, inscrição local, passe demonstrativo, lista de participantes, busca e check-in local. Limitações: sem conta, pagamentos, ingressos válidos, QR real ou sincronização. Próxima evolução: validação comercial e arquitetura de emissão segura. Validação: 2 testes passaram; `node --check src/app.mjs` e `npm run build` passaram; desktop; inscrição, passe e check-in no navegador. Inspeção visual mobile em viewport de 375 px concluída sem transbordamento horizontal; teste em dispositivo físico pendente. Captura não gravada no repositório por limitação da ferramenta.
